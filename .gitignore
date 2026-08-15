@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment files and secrets
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Test output
+playwright-report/
+test-results/
+coverage/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+config.bat
